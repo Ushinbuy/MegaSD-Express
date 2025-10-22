@@ -1,0 +1,44 @@
+# Various Altium files
+*.PrjPCBStructure
+*.SchDocPreview
+*.PcbDocPreview
+__Previews
+*.PrjPcbStructure
+*.Dat
+*.REP 
+*.TLT
+*.LOG
+*.log
+*.htm
+*.$$$
+*.step
+*.stl
+*.apr
+*.DRR
+*.RUL
+*.EXTREP
+*.GM
+*.LDP
+*.REP
+*.APR_LIB
+*Status Report.Txt
+
+#useless dirs
+# Project\ Outputs
+Project\ Logs
+# Project Outputs for*
+
+#History
+History
+
+#Exports, but not manual ones
+exports/*
+!exports/manual
+
+#Python stuff
+scripts/__pycache__/
+*.bak
+*.dwl
+*.dwl2
+
+*Temp
